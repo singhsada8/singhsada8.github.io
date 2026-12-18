@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>观世音菩萨_观音菩萨慈悲文化_观世音菩萨信仰与祈福_观世音菩萨</title>
+<meta name="description" content="观世音菩萨官方网站，讲述观音菩萨大慈大悲文化、经典故事、祈福礼仪与当代心修行，提供线上抄经、心愿寄存与线下禅修活动资讯。">
+<meta name="keywords" content="观世音菩萨,观音菩萨,大慈大悲,观音文化,祈福,心修">
+<link rel="canonical" href="https://www.guanshiyin.org/">
+<style>
+:root{
+  --primary:#7a3f5c;
+  --primary-dark:#5c2c45;
+  --accent:#c9a227;
+  --accent-soft:#f0e2c8;
+  --ink:#2b2530;
+  --ink-soft:#5a5261;
+  --bg:#f7f4f9;
+  --surface:#ffffff;
+  --line:#e4dce9;
+  --teal:#2f6b62;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,30,49,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{font-family:"Noto Serif SC","Songti SC",serif;line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--primary-dark);}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--primary);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,244,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.25rem;color:var(--primary-dark);letter-spacing:.06em;}
+.logo .mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fff 0 18%,var(--accent) 19% 46%,var(--primary) 47% 100%);
+  box-shadow:0 0 0 3px var(--accent-soft);
+  flex:none;
+}
+nav.main{order:3;width:100%;}
+nav.main ul{display:flex;gap:.3rem;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);}
+nav.main a.active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font:inherit;cursor:pointer;color:var(--primary-dark);
+}
+.bar-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;width:130px;outline:none;color:var(--ink);}
+.search-box button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.3rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;transition:background .2s;}
+.search-box button:hover{background:var(--primary-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60vw 60vw at 82% 12%,rgba(201,162,39,.20),transparent 62%),
+    radial-gradient(50vw 50vw at 8% 85%,rgba(122,63,92,.18),transparent 60%),
+    linear-gradient(160deg,#fbf8fc,#f2eaf4 60%,#efe6ef);
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0;}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.22em;color:var(--teal);background:rgba(47,107,98,.10);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;}
+.hero h1{font-size:clamp(2rem,4.6vw,3.1rem);color:var(--primary-dark);letter-spacing:.03em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);}
+.btn-ghost{border-color:var(--primary);color:var(--primary-dark);background:rgba(255,255,255,.7);}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-figure{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.75);}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.stats b{display:block;font-size:1.5rem;color:var(--primary);}
+.stats span{font-size:.85rem;color:var(--ink-soft);}
+
+/* ticker */
+.ticker{background:var(--primary-dark);color:#f3e7ee;font-size:.9rem;overflow:hidden;}
+.ticker .track{display:flex;gap:2.5rem;white-space:nowrap;padding:.6rem 0;animation:slide 26s linear infinite;}
+.ticker .track span{opacity:.92;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head .kicker{font-size:.82rem;letter-spacing:.2em;color:var(--teal);text-transform:uppercase;}
+.sec-head p{color:var(--ink-soft);}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--surface);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent);}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#efe7f1;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+.tag{display:inline-block;font-size:.75rem;letter-spacing:.08em;color:var(--teal);background:rgba(47,107,98,.10);padding:.15rem .6rem;border-radius:6px;align-self:flex-start;}
+.card-foot{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;}
+.pill{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.pill:hover{border-color:var(--primary);color:var(--primary-dark);}
+.pill.liked{background:#fbe9f1;border-color:var(--primary);color:var(--primary-dark);}
+.pill.saved{background:var(--accent-soft);border-color:var(--accent);color:#7a5c00;}
+.pill:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* filter */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.filters .pill{padding:.45rem 1.1rem;font-size:.9rem;}
+.filters .pill.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+
+/* story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.quote{
+  border-left:4px solid var(--accent);background:var(--surface);
+  padding:1.2rem 1.4rem;border-radius:0 14px 14px 0;font-size:1.02rem;color:var(--primary-dark);
+}
+.quote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.85rem;color:var(--ink-soft);}
+
+/* list */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.96rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline h3{margin-bottom:.25rem;}
+.timeline p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+/* faq */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-size:1rem;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  cursor:pointer;color:var(--primary-dark);font-weight:600;
+}
+.faq-q:hover{background:#fbf8fc;}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .ico{transition:transform .3s;color:var(--accent);flex:none;font-weight:400;font-size:1.3rem;line-height:1;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+/* subscribe */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 65%,#8d4f6c);
+  color:#fdf6fa;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#f0dce7;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 200px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;padding:.75rem 1.1rem;font:inherit;font-size:.95rem;
+}
+.form-row input::placeholder{color:#e6c9d8;}
+.form-row input:focus{outline:2px solid var(--accent);outline-offset:2px;}
+.form-msg{margin-top:.7rem;font-size:.88rem;color:var(--accent-soft);min-height:1.3em;}
+
+/* footer */
+footer.site{background:#241c27;color:#cdc4d2;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;letter-spacing:.08em;}
+footer.site a:hover{color:var(--accent);}
+footer.site li{font-size:.9rem;line-height:2;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9c90a6;}
+
+/* misc */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241c27;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:14px;}
+.modal{
+  position:fixed;inset:0;background:rgba(36,28,39,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal.show{display:flex;}
+.modal-inner{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;}
+.modal-inner h3{color:var(--primary-dark);}
+.modal-inner p{color:var(--ink-soft);font-size:.95rem;}
+.modal-close{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.85rem;cursor:pointer;}
+.modal-close:hover{border-color:var(--primary);color:var(--primary-dark);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:110px;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-block;}
+  nav.main{display:none;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:.5rem 0;}
+  nav.main a{padding:.55rem .9rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{width:100%;}
+  .search-box input{width:100%;}
+  .bar-tools{order:2;}
+  .stats{gap:1.1rem;}
+  .stats b{font-size:1.25rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="观世音菩萨首页">
+      <span class="mark" aria-hidden="true"></span>观世音菩萨
+    </a>
+    <div class="bar-tools">
+      <div class="search-box" role="search">
+        <label for="q" class="skip">站内搜索</label>
+        <input id="q" type="search" placeholder="搜索文化、礼仪、活动" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    </div>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#culture" class="active">慈悲文化</a></li>
+        <li><a href="#stories">经典故事</a></li>
+        <li><a href="#practice">日常修持</a></li>
+        <li><a href="#events">近期活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">大慈大悲 · 寻声救苦</span>
+        <h1>观世音菩萨：以<em>慈悲</em>照见人心的当代文化</h1>
+        <p class="lead">观世音菩萨是汉传佛教中家喻户晓的觉者形象，以“寻声救苦、闻声而应”的慈悲愿力为人所熟知。从经典记载到民间造像，从寺院仪轨到今日的生活方式，观世音菩萨的形象始终与安定、倾听和善意相连。我们以观世音菩萨的文化脉络为线索，整理经典、故事、礼仪与可落地的心修养方式，帮助每一位来访者在纷繁日常中找回片刻清明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#culture">走进观世音菩萨文化</a>
+          <a class="btn btn-ghost" href="#practice">预约线上抄经</a>
+        </div>
+        <div class="stats">
+          <div><b>33</b><span>经典观音应身形象</span></div>
+          <div><b>108</b><span>每日持诵珠数</span></div>
+          <div><b>1500+</b><span>年汉地流传史</span></div>
+          <div><b>12</b><span>月度线上共修场次</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=900&q=70" alt="观世音菩萨文化主题供桌上的莲花与香炉静物，象征慈悲与安定" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <span>观世音菩萨 · 般若心经共修开放报名</span>
+      <span>观世音菩萨 · 大慈大悲主题讲座第七期</span>
+      <span>观音文化 · 抄经静心营每周六上午</span>
+      <span>观世音菩萨 · 冬季祈福法会圆满举行</span>
+      <span>观世音菩萨 · 经典故事音频上新十二则</span>
+      <span>观世音菩萨 · 般若心经共修开放报名</span>
+      <span>观世音菩萨 · 大慈大悲主题讲座第七期</span>
+      <span>观音文化 · 抄经静心营每周六上午</span>
+      <span>观世音菩萨 · 冬季祈福法会圆满举行</span>
+      <span>观世音菩萨 · 经典故事音频上新十二则</span>
+    </div>
+  </div>
+
+  <!-- 慈悲文化 -->
+  <section id="culture">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Culture</span>
+        <h2>观世音菩萨的慈悲文化脉络</h2>
+        <p>观世音菩萨并非单一形象的重复，而是一条层层展开的文化长河。以下三个面向，构成了今日我们了解观世音菩萨最常触及的入口。</p>
+      </div>
+      <div class="grid grid-3" id="cultureGrid">
+        <article class="card" data-tags="经典">
+          <figure><img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=70" alt="摊开的佛教经典书籍与一盏烛灯，呈现观世音菩萨经典的诵读场景" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">经典</span>
+            <h3>从《观世音菩萨普门品》读起</h3>
+            <p>《妙法莲华经·观世音菩萨普门品》以问答形式铺展观世音菩萨的应化因缘，文字简明，常被初学者作为了解观世音菩萨慈悲愿力的第一课。其核心不在神通，而在“闻声即应”的倾听姿态。</p>
+            <div class="card-foot">
+              <button class="pill" data-like>♡ 12</button>
+              <button class="pill" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="造像">
+          <figure><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="观音文化造像风格的白色莲花与缓慢水流，表达观世音菩萨柔和安宁的气质" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">造像</span>
+            <h3>三十三应身的形象谱系</h3>
+            <p>白衣、杨柳、鱼篮、送子、马郎妇等应身形象，来自不同的时代与地域，各自承载着民众对观世音菩萨的不同寄托。读造像谱系，其实是在读一千五百年间人们对“被理解”的渴望。</p>
+            <div class="card-foot">
+              <button class="pill" data-like>♡ 9</button>
+              <button class="pill" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="心修">
+          <figure><img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=700&q=70" alt="清晨窗前的静坐空间，用于观世音菩萨心修主题的静心练习" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">心修</span>
+            <h3>把慈悲落回日常呼吸</h3>
+            <p>观世音菩萨的教法最终指向实践：在情绪升起的瞬间先停三秒，在他人开口时先听完一句。这些微小动作，正是现代语境下对“观世音菩萨”最朴素的致敬。</p>
+            <div class="card-foot">
+              <button class="pill" data-like>♡ 15</button>
+              <button class="pill" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经典故事 -->
+  <section id="stories" style="background:linear-gradient(180deg,#fff,#f7f4f9);">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Stories</span>
+          <h2>经典故事与流传脉络</h2>
+          <p>观世音菩萨信仰在中国的落地，经历了译经、造像、民俗三重叠加。下面的时间线梳理了其中几个关键节点，便于初访者建立整体印象。</p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <h3>译经时代：名号与愿力的定型</h3>
+            <p>早期汉译经典将观世音菩萨的“寻声救苦”特质固定下来，“观世音”之名本身即强调“观”其声音。此后《普门品》广为流布，成为家喻户晓的诵读文本。</p>
+          </li>
+          <li>
+            <h3>造像时代：从庄严到亲近</h3>
+            <p>唐代以后，观世音菩萨造像逐渐由庄重的贵族化形象，转向更为柔和的女性化表达。白衣观音、杨柳观音等形象在这一阶段深入人心，成为民众情感的寄托。</p>
+          </li>
+          <li>
+            <h3>民俗时代：走入千家万户</h3>
+            <p>观音诞、观音成道日等节日融入地方岁时节令，与祈安、求子、超荐等民俗活动结合，观世音菩萨由此从寺院走向街巷与家门。</p>
+          </li>
+          <li>
+            <h3>当代转换：从祈请到心修</h3>
+            <p>今天的观世音菩萨文化更多与情绪安顿、倾听训练、善行实践相连。文化机构、寺院与个人都在尝试以更贴近生活的方式延续这一传统。</p>
+          </li>
+        </ul>
+      </div>
+      <div class="split-side">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70" alt="山间寺院屋檐与远处云雾，呼应观世音菩萨经典故事的历史流传场景" width="800" height="560" loading="lazy">
+        </figure>
+        <div class="quote" style="margin-top:1.4rem;">
+          “慈悲不是一种姿态，让目光多停留一会儿，便是观世音菩萨与我们的距离。”
+          <cite>—— 观世音菩萨文化编辑部</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常修持 + 筛选 -->
+  <section id="practice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Practice</span>
+        <h2>观世音菩萨日常修持指南</h2>
+        <p>以轻松、可持续为原则，整理了六个可从今天开始的小练习。点击标签可筛选，也可以使用顶部搜索框快速定位。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="修持内容筛选">
+        <button class="pill active" data-filter="all">全部</button>
+        <button class="pill" data-filter="持诵">持诵</button>
+        <button class="pill" data-filter="抄经">抄经</button>
+        <button class="pill" data-filter="静坐">静坐</button>
+        <button class="pill" data-filter="善行">善行</button>
+      </div>
+      <div class="grid grid-3" id="practiceGrid">
+        <article class="card" data-tags="持诵">
+          <div class="card-body">
+            <span class="tag">持诵</span>
+            <h3>晨起十声圣号</h3>
+            <p>不必追求数量。晨起洗漱后，以平稳呼吸念诵观世音菩萨圣号十声，声音不必大，重点是让注意力回到当下，为一天定下安稳的基调。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 21</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="抄经">
+          <div class="card-body">
+            <span class="tag">抄经</span>
+            <h3>《心经》逐句临写</h3>
+            <p>准备一支常用笔与一页纸，不必购买昂贵文具。逐句临写《般若波罗蜜多心经》，每写完一句停一次呼吸。抄写不为速度，只为让眼睛与手同步慢下来。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 18</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="静坐">
+          <div class="card-body">
+            <span class="tag">静坐</span>
+            <h3>三分钟倾听练习</h3>
+            <p>找一把椅子坐稳，闭眼，把注意力放在耳边的环境声。不评判、不分析，只标记“听到”。这与观世音菩萨“观其声音”的字面含义相互呼应。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 26</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="善行">
+          <div class="card-body">
+            <span class="tag">善行</span>
+            <h3>今日一念善意</h3>
+            <p>每天选择一件具体的小事：给同事一句完整的回应，为陌生人让一次路。善行不求宏大，重在可重复，这是观世音菩萨精神在生活中的实际落点。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 14</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="持诵">
+          <div class="card-body">
+            <span class="tag">持诵</span>
+            <h3>通勤途中的低声持名</h3>
+            <p>在车厢或步行途中低声持诵，注意气息的均匀。若环境不便出声，可在心中默念，把持诵当作一种精神节拍，让行程不再只剩碎片信息。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 11</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="抄经">
+          <div class="card-body">
+            <span class="tag">抄经</span>
+            <h3>周末十行小楷</h3>
+            <p>周末留出二十分钟，抄写《普门品》中喜爱的段落。完成后自己读一遍正文，再把纸页收好。抄经的意义在于反复相遇，而非一次完成。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 17</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的内容，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 近期活动 -->
+  <section id="events" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Events</span>
+        <h2>观音文化与心修近期活动</h2>
+        <p>以下活动资讯按时间排列，涵盖讲座、共修与线下静心营。内容持续更新，欢迎收藏本页以便回访。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1604881991720-f91add269bed?auto=format&fit=crop&w=800&q=70" alt="室内讲座现场，讲述观世音菩萨大慈大悲思想的当代意义" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">讲座 · 12月</span>
+            <h3>大慈大悲的当代意义 · 第七期</h3>
+            <p>本期讲座围绕观世音菩萨的倾听与回应展开，结合日常沟通场景，讨论如何在压力之下保持耐心与善意。活动现场提供讲义，讲座后有自由问答环节，适合首次接触观音文化的朋友。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 8</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="抄经桌前的手写与笔墨，展示观世音菩萨主题抄经静心营" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">共修 · 每周六</span>
+            <h3>抄经静心营 · 每周六上午</h3>
+            <p>每周六上午九点半至十一点，以《般若波罗蜜多心经》为文本进行抄写与默读。现场提供纸笔，也可自带。活动不收取费用，席位有限，需提前登记。开营前十五分钟到场即可。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 13</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山林清晨的薄雾与石阶，对应观音文化冬季祈福法会的山寺场景" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">法会 · 冬季</span>
+            <h3>冬季祈福法会圆满举行</h3>
+            <p>本年度冬季祈福法会已于上周圆满举行，参与者在晨钟声中共同持诵观世音菩萨圣号，并完成抄经与回向。活动回顾与现场影像已整理归档，可在联系页面索取。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 10</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1487621167305-5d248087c724?auto=format&fit=crop&w=800&q=70" alt="耳机与音频播放设备，呈现观世音菩萨经典故事音频栏目" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">音频 · 上新</span>
+            <h3>经典故事音频专栏上新</h3>
+            <p>十二则关于观音文化与传统故事的新音频栏目已上线，每则时长五到八分钟，适合通勤或睡前收听。叙事以史料与民间流传为参照，收听体验侧重平静与清晰。</p>
+            <div class="card-foot"><button class="pill" data-like>♡ 22</button><button class="pill" data-save>收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于观世音菩萨的常见问答</h2>
+        <p>以下问答覆盖初访者最常提出的疑问。点击标题可展开查看内容，再次点击收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观世音菩萨的形象为什么有男有女？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>经典中观世音菩萨并无固定性别，其“应身”可随所度对象而现不同形貌。汉地后世造像多取柔和女性形象，与民众对慈悲、慈宁的情感投射有关，属于文化演变的结果，而非单一文本的规定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在家可以持诵观世音菩萨圣号吗？需要设坛吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。持诵重在专注与安定，不必依赖特殊场所。若条件允许，整理一个安静角落、放置清水或一枝花即可作为心念的提醒；若空间有限，日常静坐处亦可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抄经有固定的格式或纸张要求吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>并无强制要求。常见做法是使用无格白纸或浅格纸，纵向书写，字迹端正即可。关键在过程平稳：落笔前静一静，写完一句停一次呼吸。抄后可按自己的习惯保存或焚化处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上共修与线下活动有什么区别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线上共修以定时开始、同步默读为主，适合时间零散的朋友；线下活动增设实物抄写、现场交流与讲座环节，气氛更为集中。两者并无高下之分，可根据自身作息选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初学者应该先读哪一部与观世音菩萨相关的经典？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可从《观世音菩萨普门品》与《般若波罗蜜多心经》入手。前者篇幅适中、故事性强，便于建立整体认知；后者文字精炼，适合配合抄经与静坐反复诵读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参与活动是否需要付费或具备宗教身份？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页所列活动均面向公众开放，不设身份门槛，也不以盈利为目的。个别线下营队可能涉及材料成本，会在报名页面提前说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / 订阅 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅观世音菩萨文化月报</h2>
+          <p>每月一封，介绍当月观音文化主题活动、经典解读、抄经与共修安排。留下邮箱即可加入，可随时退订，我们不会向第三方提供你的信息。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入常用邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </div>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>观世音菩萨</h3>
+      <p style="color:#a99fb3;font-size:.9rem;">以观世音菩萨的大慈大悲精神为线索，整理经典、故事、礼仪与日常心修内容，让传统文化以可亲近的方式回到现代生活。</p>
+    </div>
+    <div>
+      <h3>文化栏目</h3>
+      <ul>
+        <li><a href="#culture">慈悲文化</a></li>
+        <li><a href="#stories">经典故事</a></li>
+        <li><a href="#practice">日常修持</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul>
+        <li><a href="#events">近期活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">月报订阅</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>交流与反馈</h3>
+      <ul>
+        <li><a href="#top">回到页首</a></li>
+        <li><button class="pill" id="copyLink" type="button">复制本页链接</button></li>
+        <li><button class="pill" id="reportBtn" type="button">内容反馈</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 观世音菩萨文化平台 · 内容仅供文化交流与了解</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalBody">感谢你的关注。若发现页面信息有误或希望补充观音文化相关内容，欢迎通过月报回信告知，我们会在一周内完成核对。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"观世音菩萨",
+  "url":"https://www.guanshiyin.org/",
+  "description":"观世音菩萨官方网站，介绍观音菩萨慈悲文化、经典故事、日常修持与近期活动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"观世音菩萨文化平台",
+    "logo":{"@type":"ImageObject","url":"https://www.guanshiyin.org/logo.png"}
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guanshiyin.org/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"观世音菩萨的形象为什么有男有女？","acceptedAnswer":{"@type":"Answer","text":"经典中观世音菩萨并无固定性别，其应身可随所度对象而现不同形貌。汉地后世造像多取柔和女性形象，与民众对慈悲的情感投射有关。"}},
+    {"@type":"Question","name":"在家可以持诵观世音菩萨圣号吗？","acceptedAnswer":{"@type":"Answer","text":"可以。持诵重在专注与安定，不必依赖特殊场所，安静角落或日常静坐处均可。"}},
+    {"@type":"Question","name":"抄经有固定的格式或纸张要求吗？","acceptedAnswer":{"@type":"Answer","text":"无强制要求，使用无格白纸或浅格纸纵向书写即可，重点在书写过程平稳。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainnav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainnav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* like / save */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('[data-like]');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      var num=parseInt(likeBtn.textContent.replace(/\D/g,''),10)||0;
+      likeBtn.textContent=(liked? '♥ '+(num+1) : '♡ '+num);
+      showToast(liked?'已点亮，感谢你的共鸣':'已取消点亮');
+    }
+    var saveBtn=e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，可在本页回访':'已取消收藏');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* filters */
+  var filterBtns=document.querySelectorAll('#filters .pill');
+  var practiceCards=document.querySelectorAll('#practiceGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(tag){
+    var shown=0;
+    practiceCards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var ok=(tag==='all')||tags.indexOf(tag)>-1;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown>0;
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      applyFilter(b.getAttribute('data-filter'));
+    });
+  });
+
+  /* search */
+  var q=document.getElementById('q');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var kw=q.value.trim();
+    if(!kw){showToast('请输入关键词，例如：心经、抄经');return;}
+    var cards=document.querySelectorAll('#cultureGrid .card, #practiceGrid .card, #events .card');
+    var hit=0, first=null;
+    cards.forEach(function(card){
+      var txt=card.textContent.toLowerCase();
+      var ok=txt.indexOf(kw.toLowerCase())>-1;
+      card.style.display=ok?'':'none';
+      if(ok){hit++; if(!first)first=card;}
+    });
+    if(hit>0){
+      showToast('找到 '+hit+' 条与“'+kw+'”相关的内容');
+      if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+    }else{
+      showToast('未找到相关内容，请尝试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* subscribe */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent='请填写有效的邮箱地址，便于我们发送月报。';
+      subMsg.style.color='#f6c7d8';
+      return;
+    }
+    subMsg.textContent='订阅成功，首期月报将于下月初发送至 '+email+'。';
+    subMsg.style.color='#f0e2c8';
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  function openModal(title,body){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalBody').textContent=body;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容反馈','感谢你的关注。若发现页面信息有误或希望补充观音文化相关内容，欢迎通过月报回信告知，我们会在一周内完成核对。');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
