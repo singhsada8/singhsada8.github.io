@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩免费_中日韩免费资源站_中日韩免费文化资讯</title>
+<meta name="description" content="中日韩免费文化资源平台，汇集三国影视、音乐、旅行与生活方式内容，提供中日韩免费资讯、活动信息与实用指南，一站了解东亚文化。">
+<meta name="keywords" content="中日韩免费,中日韩免费资源,中日韩免费文化,东亚文化,日韩影视,中日韩旅游">
+<link rel="canonical" href="https://www.zhongrihanmianfei.example/">
+<meta property="og:title" content="中日韩免费_中日韩免费资源站_中日韩免费文化资讯">
+<meta property="og:description" content="中日韩免费文化资源平台，汇集三国影视、音乐、旅行与生活方式内容，提供中日韩免费资讯与实用指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中日韩免费",
+  "url": "https://www.zhongrihanmianfei.example/",
+  "description": "中日韩免费文化资源平台，汇集三国影视、音乐、旅行与生活方式内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhongrihanmianfei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#164a6e;
+  --brand-light:#e8f1f7;
+  --accent:#e07a3c;
+  --accent-light:#fdf1e8;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --line:#d8e2ea;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(22,74,110,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark);text-decoration:underline}
+a:focus-visible,button:focus-visible{-webkit-outline:3px solid var(--accent);outline:3px solid var(--accent);outline-offset:2px}
+button{font-family:inherit;cursor:pointer}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  padding:.5rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-weight:500;font-size:.95rem;display:block;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f5f8b 0%,#2d7ba8 55%,#3f95b5 100%);
+  color:#fff;padding:3.4rem 1.1rem 3rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:38vw;height:38vw;border-radius:50%;
+  background:rgba(224,122,60,.22);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+.hero p{font-size:1.02rem;color:#dcecf6;max-width:44em;margin-bottom:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;
+  border:none;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(224,122,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(224,122,60,.42);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;color:#fff}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe4f1}
+
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:3rem 1.1rem}
+.section-head{margin-bottom:1.7rem}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-light);padding:.28rem .75rem;border-radius:999px;margin-bottom:.65rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--brand-dark);margin-bottom:.5rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);max-width:52em}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e2}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft)}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem}
+.tag{
+  font-size:.76rem;color:var(--brand);background:var(--brand-light);
+  padding:.18rem .6rem;border-radius:999px;border:1px solid transparent;
+}
+.tag:hover{background:#d7e8f3}
+.tag.is-active{background:var(--brand);color:#fff}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;align-items:center}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.14)}
+.filter-btn{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-info{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+.filter-empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* article blocks */
+.article-wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#bcd3e2}
+.article h3{font-size:1.12rem;color:var(--brand-dark);margin-bottom:.35rem}
+.article .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.5rem}
+.article p{font-size:.93rem;color:var(--ink-soft)}
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.aside-box h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.8rem}
+.aside-box ul{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+.aside-box li{font-size:.9rem;color:var(--ink-soft);padding-left:1rem;position:relative}
+.aside-box li::before{content:"";position:absolute;left:0;top:.68em;width:.4rem;height:.4rem;border-radius:50%;background:var(--accent)}
+
+/* interactions */
+.action-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.8rem;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.84rem;transition:.18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.is-on{background:var(--accent-light);border-color:var(--accent);color:#c25a1c}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:none;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{transition:transform .22s ease;color:var(--accent);font-weight:800;font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft)}
+
+/* quote stat band */
+.band{
+  background:linear-gradient(135deg,#164a6e,#1f5f8b);color:#fff;
+  padding:2.6rem 1.1rem;margin-top:1rem;
+}
+.band-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.band b{display:block;font-size:1.7rem;color:#ffd9bd}
+.band span{font-size:.85rem;color:#cfe4f1}
+
+/* footer */
+.site-footer{background:#12242f;color:#b8cad7;padding:2.4rem 1.1rem 1.4rem;margin-top:1rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.8}
+.site-footer ul{list-style:none}
+.site-footer a{color:#b8cad7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#8ea5b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12242f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,36,47,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-close{
+  float:right;border:none;background:var(--brand-light);color:var(--brand);border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;line-height:1;
+}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.92rem;margin-bottom:.8rem;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,95,139,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .article-wrap{grid-template-columns:1fr;gap:2rem}
+  .band-inner{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.5rem 1.1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .7rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero{padding:2.4rem 1.1rem 2.2rem}
+  .section{padding:2.2rem 1.1rem}
+  .band-inner{grid-template-columns:1fr 1fr;gap:.9rem}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .band b{font-size:1.35rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>中日韩免费</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#culture">文化专题</a></li>
+        <li><a href="#pick">精选推荐</a></li>
+        <li><a href="#guide">实用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="kicker">东亚文化 · 每日更新</span>
+        <h1>中日韩免费文化内容，一站读懂三国的日常与远方</h1>
+        <p>「中日韩免费」是一个围绕中日韩三国文化、影视、音乐、旅行与生活方式的内容平台。我们把零散的中日韩免费资讯整理成清晰的专题，从东京的街角唱片店到首尔的独立咖啡馆，再到成都与京都的四季风物，帮助你用更低的门槛接触东亚文化。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">查看精选内容</a>
+          <a class="btn btn-ghost" href="#guide">阅读实用指南</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台内容数据概览">
+        <div class="stat"><b>380+</b><span>专题文章</span></div>
+        <div class="stat"><b>26</b><span>合作城市</span></div>
+        <div class="stat"><b>1.2万</b><span>月度读者</span></div>
+        <div class="stat"><b>98%</b><span>内容可读性评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="culture">
+    <div class="section-head">
+      <span class="kicker">文化专题</span>
+      <h2>中日韩免费文化专题：从流行到传统的三条线索</h2>
+      <p>东亚三国的文化联系紧密而各有性格。我们按三个方向梳理中日韩免费文化内容：影像与音乐、旅行与街区、饮食与手作。每个专题都配有背景说明与参考信息，方便你快速建立整体认识。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=70" alt="东京街头的老唱片店与排列整齐的黑胶唱片，体现日本音乐文化氛围" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>影像与音乐：三国流行文化的互相影响</h3>
+          <p>日本的城市民谣与动画配乐、韩国的偶像工业与独立乐队、华语的电影与剧集，共同构成了东亚流行文化的基本盘。中日韩免费专题会追踪近期值得关注的专辑、剧集和影展消息。</p>
+          <div class="tag-row"><span class="tag">音乐</span><span class="tag">影视</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=70" alt="韩国首尔传统街区的屋檐与小巷，展示韩国旅行文化景观" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>旅行与街区：三国城市的步行动线</h3>
+          <p>把旅行拆解成可执行的街区动线，是「中日韩免费」旅行板块的核心思路。京都的寺院小径、首尔的山城阶梯、杭州与苏州的园林水巷，都可以用半天的时间慢慢走完。</p>
+          <div class="tag-row"><span class="tag">旅行</span><span class="tag">城市</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=800&q=70" alt="日式料理与韩式小菜并排摆放的餐桌，体现东亚饮食文化交流" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>饮食与手作：一餐一器的日常美学</h3>
+          <p>从季节限定的和果子到腌渍小菜，从陶器与漆器到木工与染织，东亚的日常器物里藏着相似的克制与讲究。我们邀请手作人分享制作过程，让中日韩免费的文化内容更贴近生活。</p>
+          <div class="tag-row"><span class="tag">饮食</span><span class="tag">手作</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="pick">
+    <div class="section-head">
+      <span class="kicker">精选推荐</span>
+      <h2>本期中日韩免费精选：可按标签筛选的内容清单</h2>
+      <p>下面的清单每两周更新一次。你可以用标签或关键词快速筛选，找到与自己兴趣相符的中日韩免费内容。筛选结果会即时显示数量，方便你判断是否需要调整条件。</p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="search" id="searchInput" placeholder="输入关键词筛选，例如：京都、音乐、街区" aria-label="搜索精选内容">
+      <button class="filter-btn is-active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="旅行">旅行</button>
+      <button class="filter-btn" data-filter="音乐">音乐</button>
+      <button class="filter-btn" data-filter="饮食">饮食</button>
+      <button class="filter-btn" data-filter="阅读">阅读</button>
+    </div>
+    <p class="result-info" id="resultInfo" aria-live="polite">共显示 6 条内容</p>
+
+    <div class="grid grid-3" id="pickGrid">
+      <article class="card" data-tags="旅行 城市">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=800&q=70" alt="日本京都清水寺周边的秋季红叶与石板路，适合步行游览" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>京都半日：避开人流的寺院小动线</h3>
+          <p>从南禅寺一路向北，经过银阁寺再折回哲学之道，这条动线上午人少、下午光影柔和，适合第一次到访京都的旅行者。</p>
+          <div class="tag-row"><span class="tag">旅行</span><span class="tag">城市</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="音乐">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="黑胶唱机与耳机组成的日式听音角落，呈现音乐聆听体验" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>五张值得反复听的东亚城市民谣</h3>
+          <p>这些专辑把城市噪音、通勤情绪和季节感写进了旋律，是了解三国音乐气质的一扇小窗。每张都附上推荐曲目与收听场景。</p>
+          <div class="tag-row"><span class="tag">音乐</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="饮食">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="韩式拌饭与多碟小菜的家常餐桌，色彩丰富" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>家庭版拌饭：从泡菜到酱料的搭配思路</h3>
+          <p>不必追求餐厅摆盘，家常拌饭的重点在于五种蔬菜的口感层次和辣酱的甜辣比例。文中给出可替换的食材方案。</p>
+          <div class="tag-row"><span class="tag">饮食</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="阅读 旅行">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="图书馆中整齐书架与温暖灯光，适合东亚文化阅读场景" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>三国文化书单：从田野调查到城市笔记</h3>
+          <p>挑选十本适合入门的中日韩文化读物，覆盖城市研究、饮食志与手工艺记录，附阅读顺序建议，帮助读者建立系统视角。</p>
+          <div class="tag-row"><span class="tag">阅读</span><span class="tag">旅行</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="旅行 饮食">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?auto=format&fit=crop&w=800&q=70" alt="韩国传统市场的蔬果摊位与顾客交流，呈现当地饮食旅行体验" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>首尔周中市场：早晨六点的真实烟火气</h3>
+          <p>周中的传统市场节奏更慢，能看清摊主如何挑选应季食材。文章整理了一条边走边吃的动线，并注明最佳到访时段。</p>
+          <div class="tag-row"><span class="tag">旅行</span><span class="tag">饮食</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="音乐 阅读">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=70" alt="录音室中的调音台与监听音箱，代表东亚独立音乐制作现场" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>独立乐队访谈：小场地里的声音实验</h3>
+          <p>三位来自不同城市的乐手聊了聊排练空间、演出票价与听众构成，也分享了对中日韩免费音乐资源的看法。</p>
+          <div class="tag-row"><span class="tag">音乐</span><span class="tag">阅读</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="filter-empty" id="filterEmpty">没有找到匹配的内容，试试更换关键词或清空筛选条件。</div>
+  </section>
+
+  <section class="band">
+    <div class="band-inner">
+      <div><b>2019</b><span>平台开始运营</span></div>
+      <div><b>26</b><span>覆盖城市</span></div>
+      <div><b>380+</b><span>原创专题</span></div>
+      <div><b>每周2次</b><span>内容更新频率</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <span class="kicker">实用指南</span>
+      <h2>中日韩免费实用指南：规划一次文化主题出行</h2>
+      <p>想以文化为主题走一遍东亚，前期准备往往比行程本身更重要。我们整理了三类常见问题：时间选择、预算规划与在地体验，供你在出发前参考。以下内容为编辑团队根据公开资料整理的经验总结。</p>
+    </div>
+
+    <div class="article-wrap">
+      <div class="article-list">
+        <article class="article" data-article="1">
+          <h3>第一步：用季节和节庆确定出发时间</h3>
+          <p class="meta">指南 · 阅读约 4 分钟</p>
+          <p>很多文化体验与季节强绑定：日本的樱花季与红叶季、韩国的秋季庆典、中国江南的梅雨与桂花期，都会明显影响体验与价格。建议先列出你最想参与的三个活动，再倒推时间。避开当地长假前后三天，通常能获得更从容的街道体验与更合理的住宿选择。</p>
+          <div class="action-bar">
+            <button class="act-btn like-btn" aria-label="点赞这篇指南">👍 <span class="like-count">128</span></button>
+            <button class="act-btn fav-btn" aria-label="收藏这篇指南">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-copy="#guide" aria-label="复制本页链接">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-article="2">
+          <h3>第二步：预算分配与交通选择</h3>
+          <p class="meta">指南 · 阅读约 5 分钟</p>
+          <p>文化主题出行的花费主要集中在住宿与交通。城市间移动优先考虑铁路与长途巴士，城市内部用一张当地交通卡即可覆盖大部分线路。饮食预算建议留出弹性，把主要开销放在两到三家想认真体验的餐厅，其余时间交给市场与便利店，反而更容易接触当地日常。</p>
+          <div class="action-bar">
+            <button class="act-btn like-btn" aria-label="点赞这篇指南">👍 <span class="like-count">94</span></button>
+            <button class="act-btn fav-btn" aria-label="收藏这篇指南">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-copy="#guide" aria-label="复制本页链接">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-article="3">
+          <h3>第三步：如何真正参与在地文化</h3>
+          <p class="meta">指南 · 阅读约 4 分钟</p>
+          <p>参与感来自细节：提前了解基本礼仪、学会几句问候语、在博物馆与美术馆留出足够时间、逛一次当地书店。很多城市都有面向游客的手作课程与文化讲座，这些活动往往价格不高但信息密度很高，是「中日韩免费」内容团队最推荐的体验方式。</p>
+          <div class="action-bar">
+            <button class="act-btn like-btn" aria-label="点赞这篇指南">👍 <span class="like-count">76</span></button>
+            <button class="act-btn fav-btn" aria-label="收藏这篇指南">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-copy="#guide" aria-label="复制本页链接">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <aside class="aside-box" aria-label="延伸阅读">
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#culture">三国流行文化的互相影响，从音乐到剧集</a></li>
+          <li><a href="#pick">街区动线清单：用半天走完一座老城</a></li>
+          <li><a href="#faq">常见问题：内容是否全部免费阅读</a></li>
+          <li><a href="#contact">关于「中日韩免费」的内容原则</a></li>
+        </ul>
+        <p style="margin-top:1rem;font-size:.86rem;color:var(--ink-soft)">我们坚持内容可核查、来源可追溯，所有推荐都基于编辑实地体验与公开资料整理。</p>
+        <button class="act-btn" id="openAuthorModal" style="margin-top:1rem">查看编辑团队信息</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于中日韩免费的常见问题</h2>
+      <p>以下是读者提问频率较高的几个问题，点击即可展开查看回答。若仍有疑问，欢迎通过页脚的反馈入口联系我们。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">站内内容是否全部免费阅读？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>是的，站内所有专题文章、精选清单与实用指南均免费开放阅读，无需注册登录。部分线下活动报名由合作方独立管理，会单独说明规则。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容更新频率如何？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>精选清单每两周更新一次，文化专题与实用指南每周更新两次。遇到节庆、影展、展览等节点会加密更新，具体以首页公告为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与内容投稿或提供线索？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>我们欢迎熟悉东亚文化的作者与读者提供选题线索。点击页脚或本节下方的投稿入口填写简要说明，编辑会在五个工作日内回复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">推荐信息是否具有时效性？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>涉及营业时间、票价与临时展览的信息会标注核实日期。出行前仍建议以官方渠道的最新公告为准，我们也会在读者反馈后及时修正。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以对内容提出勘误或建议吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>当然可以。每条内容下方都有反馈入口，你可以说明具体段落与问题。我们会逐条核对，并在确认后在文中补充更正说明。</p></div>
+      </div>
+    </div>
+    <div style="margin-top:1.5rem">
+      <button class="btn btn-primary" id="openSubmitModal">投稿入口</button>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-head">
+      <span class="kicker">关于我们</span>
+      <h2>关于「中日韩免费」的内容原则与团队</h2>
+      <p>「中日韩免费」由一支持续深耕东亚生活方式的编辑与内容策划团队运营。我们相信，文化的传播不需要复杂包装，清晰、可信、有耐心的内容本身就足够打动人。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="aside-box">
+        <h3>内容原则</h3>
+        <ul>
+          <li>优先呈现可体验、可执行的在地信息，避免空泛描述。</li>
+          <li>涉及价格、时间、地址的信息标注核实日期。</li>
+          <li>尊重各地文化习俗与隐私，不做猎奇式表达。</li>
+          <li>读者反馈会进入轮巡校对流程，发现问题及时更正。</li>
+        </ul>
+      </div>
+      <div class="aside-box">
+        <h3>合作与联系</h3>
+        <ul>
+          <li>内容合作：editor@zhongrihanmianfei.example</li>
+          <li>线索提供：tips@zhongrihanmianfei.example</li>
+          <li>内容勘误：通过每篇文章的反馈入口提交</li>
+          <li>办公时间：周一至周五 10:00–18:00</li>
+        </ul>
+        <p style="margin-top:1rem;font-size:.86rem;color:var(--ink-soft)">我们会在收到合作意向后的五个工作日内回复，并说明内容审核标准。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>中日韩免费</h4>
+      <p>围绕中日韩三国的影视、音乐、旅行与生活方式，提供可读、可信、可执行的文化内容。让关心东亚文化的你，用更低的门槛接触到更真实的日常。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#culture">文化专题</a></li>
+        <li><a href="#pick">精选推荐</a></li>
+        <li><a href="#guide">实用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>专题关键词</h4>
+      <ul>
+        <li>中日韩免费文化资讯</li>
+        <li>日韩影视与音乐推荐</li>
+        <li>东亚城市旅行动线</li>
+        <li>三国饮食与手作指南</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 中日韩免费 · 内容仅供文化交流参考</span>
+    <span>最近更新：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+    <h3 id="authorTitle">编辑团队信息</h3>
+    <p>「中日韩免费」内容团队目前包含 6 位常驻编辑与 12 位特约作者，分布在东京、首尔、上海与成都。团队成员分别负责影视音乐、城市旅行、饮食手作三条内容线，每篇内容均需通过选题会与双人校对。</p>
+    <p>特约作者多为长期居住当地的写作者、摄影师与手作人，他们会定期提供实地观察与一手信息，帮助我们保持内容的准确与温度。</p>
+    <button class="btn btn-primary" data-close-modal>我知道了</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎分享你熟悉的中日韩文化选题。请填写联系方式与简要说明，编辑会在五个工作日内回复。</p>
+    <input type="text" id="submitName" placeholder="你的称呼" aria-label="你的称呼">
+    <input type="email" id="submitMail" placeholder="联系邮箱" aria-label="联系邮箱">
+    <textarea id="submitText" rows="3" placeholder="选题说明，例如：某城市的独立书店地图" aria-label="选题说明"></textarea>
+    <button class="btn btn-primary" id="submitSend">提交线索</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 精选内容筛选与搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var resultInfo = document.getElementById('resultInfo');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var kwOk = kw === '' || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultInfo.textContent = '共显示 ' + shown + ' 条内容';
+    filterEmpty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('is-on');
+      countEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var hash = btn.getAttribute('data-copy') || '';
+      var url = location.origin + location.pathname + hash;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(el){ el.classList.add('show'); }
+  function closeModals(){ document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); }); }
+  document.getElementById('openAuthorModal').addEventListener('click', function(){ openModal(document.getElementById('authorModal')); });
+  document.getElementById('openSubmitModal').addEventListener('click', function(){ openModal(document.getElementById('submitModal')); });
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){ b.addEventListener('click', closeModals); });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    var mail = document.getElementById('submitMail').value.trim();
+    if(!name || !mail){ showToast('请填写称呼与联系邮箱'); return; }
+    closeModals();
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitMail').value = '';
+    document.getElementById('submitText').value = '';
+    showToast('线索已提交，编辑会尽快联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
